@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Agent AI</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="panel chat-panel">
+        <header>
+          <p class="eyebrow">MCP + RAG</p>
+          <h1>Agent AI</h1>
+        </header>
+
+        <form class="ask-form" action="/ask" method="post">
+          <textarea
+            name="query"
+            rows="4"
+            placeholder="Ask anything from your local RAG notes..."
+          ></textarea>
+          <button type="submit">Ask Agent</button>
+        </form>
+
+        <div class="output">
+          <div>
+            <span>Plan</span>
+            <pre>{{ plan }}</pre>
+          </div>
+          <div>
+            <span>Research</span>
+            <pre>{{ research }}</pre>
+          </div>
+          <div>
+            <span>Answer</span>
+            <pre>{{ answer }}</pre>
+          </div>
+        </div>
+      </section>
+
+      <aside class="panel side-panel">
+        <section>
+          <h2>Add RAG Note</h2>
+          <form class="stack" action="/rag/add" method="post">
+            <input name="title" placeholder="Title" />
+            <textarea name="text" rows="7" placeholder="Paste notes, facts, or document text..."></textarea>
+            <button type="submit">Save Note</button>
+          </form>
+          <p class="status">{{ rag_status }}</p>
+        </section>
+
+        <section>
+          <h2>Search RAG</h2>
+          <form class="stack" action="/rag/search" method="post">
+            <input name="query" placeholder="Search local notes" />
+            <button type="submit">Search</button>
+          </form>
+          <pre class="results">{{ search_results }}</pre>
+        </section>
+      </aside>
+    </main>
+  </body>
+</html>

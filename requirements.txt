@@ -1,0 +1,12 @@
+langchain
+langgraph
+chromadb
+faiss-cpu
+pypdf
+sentence-transformers
+fastapi
+uvicorn
+requests
+python-dotenv
+toolz
+openai

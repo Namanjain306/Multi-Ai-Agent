@@ -1,0 +1,167 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #eef2f5;
+  color: #17202a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+.app {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 380px;
+  gap: 18px;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.panel {
+  background: #ffffff;
+  border: 1px solid #d8e0e7;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(25, 40, 55, 0.08);
+}
+
+.chat-panel {
+  padding: 24px;
+}
+
+.side-panel {
+  display: grid;
+  gap: 20px;
+  align-content: start;
+  padding: 20px;
+}
+
+.eyebrow {
+  margin: 0 0 6px;
+  color: #24705e;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+h1,
+h2 {
+  margin: 0;
+  letter-spacing: 0;
+}
+
+h1 {
+  font-size: 34px;
+}
+
+h2 {
+  margin-bottom: 12px;
+  font-size: 18px;
+}
+
+.ask-form,
+.stack {
+  display: grid;
+  gap: 10px;
+}
+
+.ask-form {
+  margin: 22px 0;
+}
+
+textarea,
+input {
+  width: 100%;
+  border: 1px solid #c9d4df;
+  border-radius: 7px;
+  padding: 12px;
+  color: #17202a;
+  background: #fbfcfd;
+  resize: vertical;
+}
+
+textarea:focus,
+input:focus {
+  outline: 3px solid rgba(36, 112, 94, 0.18);
+  border-color: #24705e;
+}
+
+button {
+  min-height: 42px;
+  border: 0;
+  border-radius: 7px;
+  padding: 0 16px;
+  background: #24705e;
+  color: #ffffff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d5d4e;
+}
+
+button:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.output {
+  display: grid;
+  gap: 14px;
+}
+
+.output span {
+  display: block;
+  margin-bottom: 6px;
+  color: #526273;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+pre {
+  min-height: 70px;
+  margin: 0;
+  overflow: auto;
+  white-space: pre-wrap;
+  word-break: break-word;
+  border: 1px solid #d8e0e7;
+  border-radius: 7px;
+  padding: 12px;
+  background: #f7f9fb;
+  line-height: 1.45;
+}
+
+.status {
+  min-height: 22px;
+  margin: 10px 0 0;
+  color: #526273;
+  font-size: 14px;
+}
+
+.results {
+  margin-top: 10px;
+  max-height: 260px;
+}
+
+@media (max-width: 860px) {
+  .app {
+    grid-template-columns: 1fr;
+    padding: 14px;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+}

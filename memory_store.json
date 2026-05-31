@@ -1,0 +1,4 @@
+{
+  "what is python used for?": "Answer based on local RAG sources:\n\nPlan: Task: Research about -> What is Python used for?\n\nLocal RAG Context:\n[Python note | chunk 1 | score 3.5]\nPython is a programming language used for AI, web apps, automation, and data work.\n\nUse the cited chunks above as the source trail for this answer.",
+  "kntkl": "I could not find a matching answer in the local RAG store yet.\n\nPlan: Task: Research about -> kntkl\n\nLocal RAG Context: No matching documents found yet.\n\nNote: Add notes/documents from the UI to make answers more specific.\n\nAdd a document/note in the RAG panel, then ask again."
+}
